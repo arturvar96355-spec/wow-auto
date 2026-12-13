@@ -21,7 +21,7 @@ export function FilmLamp() {
       <div role="tablist" aria-label="Тип плёнки" className="grid grid-cols-3 border-b border-line">
         {films.map((x) => (
           <button key={x.id} role="tab" aria-selected={x.id === id} onClick={() => setId(x.id)}
-            className={cn('min-h-14 px-2 py-3 text-xs font-semibold transition-colors sm:text-sm', x.id === id ? 'bg-wow/15 text-white shadow-[inset_0_-2px_0_var(--color-wow)]' : 'text-text hover:text-chrome')}>
+            className={cn('min-h-14 px-2 py-3 text-xs font-semibold transition-colors sm:text-sm', x.id === id ? 'bg-accent/15 text-white shadow-[inset_0_-2px_0_var(--color-accent)]' : 'text-text hover:text-chrome')}>
             {x.label}
           </button>
         ))}
@@ -69,8 +69,8 @@ export function FilmLamp() {
               </dl>
               {id === 'ceramic' && (
                 <figure className="mt-5 rounded-2xl border border-line bg-white/[0.03] p-4">
-                  <blockquote className="text-chrome">«{tg('В салоне меньше стало жарить и температура в салоне в жаркие дни упала на 5-7 градусов.')}»</blockquote>
-                  <figcaption className="mt-2 flex items-center gap-1.5 text-sm"><CircleCheck size={15} className="text-wow" />Антон · из отзыва клиента на Яндекс Картах</figcaption>
+                  <blockquote className="text-chrome">«{tg('В жару в салоне заметно прохладнее, чем раньше.')}»</blockquote>
+                  <figcaption className="mt-2 flex items-center gap-1.5 text-sm"><CircleCheck size={15} className="text-accent" />Сергей · пример отзыва</figcaption>
                 </figure>
               )}
             </motion.div>

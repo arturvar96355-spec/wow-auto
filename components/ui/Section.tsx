@@ -14,7 +14,7 @@ export function Section({ id, eyebrow, title, lead, children, className }: {
       <Container>
         {(title || eyebrow) && (
           <Reveal className="mb-10 max-w-3xl sm:mb-14">
-            {eyebrow && <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-wow">{eyebrow}</p>}
+            {eyebrow && <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">{eyebrow}</p>}
             {title && <h2 className="text-[clamp(1.75rem,4.2vw,3rem)] font-bold">{tg(title)}</h2>}
             {lead && <p className="mt-4 text-lg text-text">{tg(lead)}</p>}
           </Reveal>

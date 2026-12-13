@@ -28,7 +28,7 @@ export const ppfFinishes = [
 ] as const;
 export type Finish = (typeof ppfFinishes)[number]['id'];
 
-/** Цена по классу × зона. По умолчанию null — цены от клиента. */
+/** Цена по классу × зона. По умолчанию null — цены не указаны. */
 export const ppfPrices: Record<CarClass, Partial<Record<ZoneId, number | null>>> = {
   sedan: {}, crossover: {}, suv: {},
 };

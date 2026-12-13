@@ -44,7 +44,7 @@ function TopView({ zone }: { zone: GlassZone }) {
   const rear = zone === 'rear' || zone === 'all';
   const front = zone === 'front-side' || zone === 'all';
   const strip = zone === 'windshield-strip';
-  const on = 'fill-[rgb(100_160_230/0.55)] stroke-wow';
+  const on = 'fill-[rgb(100_160_230/0.55)] stroke-accent';
   const off = 'fill-white/[0.04] stroke-white/20';
   const mir = (d: string, cls: string) => (<><path d={d} className={`${cls} transition-colors duration-300`} strokeWidth="1.5" /><path d={d} transform="translate(220 0) scale(-1 1)" className={`${cls} transition-colors duration-300`} strokeWidth="1.5" /></>);
   return (

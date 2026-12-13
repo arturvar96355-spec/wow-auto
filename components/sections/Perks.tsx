@@ -16,7 +16,7 @@ export function Perks() {
             return (
               <li key={p.title}>
                 <Reveal delay={i * 0.06} className="flex gap-4">
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-line bg-white/[0.03] text-wow"><Icon size={22} strokeWidth={1.5} /></span>
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-line bg-white/[0.03] text-accent"><Icon size={22} strokeWidth={1.5} /></span>
                   <div>
                     <p className="font-display text-sm font-semibold text-chrome"><T>{p.title}</T></p>
                     <p className="mt-1 text-sm"><T>{p.text}</T></p>

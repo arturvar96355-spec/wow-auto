@@ -1,57 +1,24 @@
-# WoW auto — концепт сайта
+# Nova auto — демонстрационный сайт
 
-Тонировка и защитные плёнки в Марьино. Статический сайт на Next.js 16 (`output: 'export'`).
+Вымышленная студия тонировки и защитных плёнок. Пример работы студии Kovagor для портфолио. Компания, адрес, телефон, рейтинг и отзывы придуманы.
+
+Статический сайт на Next.js 16 (`output: 'export'`), Tailwind 4, Motion, GSAP, Lenis.
 
 ```bash
 npm install
 npm run dev          # http://localhost:3000
 npm run build        # статическая сборка в out/
-npm run placeholders # список всех заглушек [ … ] — что запросить у клиента
+npm run placeholders # список заглушек [ … ] в тексте
 ```
 
-Тексты, цены и контакты лежат в `content/`. Решения — в `DECISIONS.md`, план — в `docs/PLAN.md`.
-Деплой: Cloudflare Pages (build `npm run build`, output `out`) или GitHub Pages (`NEXT_PUBLIC_BASE_PATH=/wow-auto`).
+## Что внутри
+- Главная: hero, примерка тонировки, «Лампа» (сравнение плёнок), калькулятор защитной плёнки, сцена «Как проходит» на GSAP, «до и после», отзывы, запись.
+- Страницы: `/tonirovka`, `/zashchitnaya-plenka`, `/atermalnaya-plenka`, `/polirovka-i-keramika`, `/himchistka`, `/ceny`, `/kak-zaekhat`, `/privacy`, `/styleguide`.
+- `content/` — тексты, цены, отзывы, контакты. Название, адрес и телефон меняются в `content/site.ts`.
+- `scripts/` — скриншоты Playwright (`shots.mjs`), автотест интерактивов (`interact.mjs`), сцена с pin (`scene.mjs`).
+- `DECISIONS.md` — технические решения.
 
-## Скрипты
-- `npm run shots` — скриншоты Playwright: `node scripts/shots.mjs <url> <путь> <имя> <ширины>`.
-- `node scripts/interact.mjs` — автотест интерактивов (примерка, лампа, калькулятор, слайдер, форма, меню).
-- `node scripts/scene.mjs` — скриншоты pin-сцены «Как проходит».
-
-## Структура
-`app/` — страницы · `components/sections` — секции · `components/widgets` — интерактивы · `content/` — тексты, цены, отзывы · `lib/` — типограф, заявка · `docs/` — ТЗ, обзор клиента, отзывы, план · `.claude/skills/` — правила проекта.
-
-## Заглушки: что запросить у клиента
-(генерируется `npm run placeholders`)
-
-- [ ] 70% — проверить по ТР ТС 018/2011
-- [ ] время
-- [ ] куда ехать дальше — описать на месте
-- [ ] марки — уточнить
-- [ ] номер WhatsApp — от клиента
-- [ ] ориентир въезда — описать на месте
-- [ ] от … ₽
-- [ ] от … ₽ — от клиента
-- [ ] политика — от клиента
-- [ ] режим — уточнить
-- [ ] согласовать формулировку
-- [ ] список марок — уточнить
-- [ ] способы оплаты — уточнить
-- [ ] условия — от клиента
-- [ ] условия гарантии — от клиента
-- [ ] уточнить
-- [ ] уточнить у клиента
-- [ ] формулировку — согласовать
-- [ ] фото — от клиента
-- [ ] фото — сделать на месте
-- [ ] фото бокса — сделать на месте
-- [ ] фото въезда — сделать на месте
-- [ ] фото дома — сделать на месте
-- [ ] фото работ — от клиента
-- [ ] цены от клиента
-- [ ] юрлицо — от клиента
-
-Дополнительно: цены в `content/ppf.ts`, `content/services.ts`, `content/tint.ts` (сейчас `null`), номер мессенджера в `content/site.ts` (`messenger.number`).
+Сайт закрыт от индексации: `noindex`, `robots.txt` с `Disallow: /`.
 
 ## Деплой
-Cloudflare Pages: подключить репозиторий, build command `npm run build`, output `out`. Резерв — GitHub Pages: `NEXT_PUBLIC_BASE_PATH=/wow-auto npm run build`, папку `out` публиковать через `actions/upload-pages-artifact`. Для OG-картинок задать `NEXT_PUBLIC_SITE_URL`.
-После выкладки открыть сайт с мобильного интернета без VPN: загрузка, шрифты, виджеты, форма.
+Cloudflare Pages: build command `npm run build`, output `out`. Запасной вариант — GitHub Pages: `NEXT_PUBLIC_BASE_PATH=/<имя-репозитория> npm run build`, папку `out` публиковать через `actions/upload-pages-artifact`. Для OG-картинки задать `NEXT_PUBLIC_SITE_URL`.

@@ -80,12 +80,12 @@ export function BeforeAfter({ pairs = allPairs }: { pairs?: Pair[] }) {
         <span className="absolute bottom-3 left-3 rounded-full bg-night/70 px-3 py-1 text-xs text-muted backdrop-blur">Пример</span>
         <div className="absolute inset-y-0 w-0.5 bg-white/80" style={{ left: `${pos}%` }}>
           <div role="slider" tabIndex={0} aria-label="Сравнение до и после" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(pos)} onKeyDown={onKey}
-            className={cn('absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 cursor-ew-resize items-center justify-center rounded-full border-2 border-white bg-wow-btn text-white shadow-lg')}>
+            className={cn('absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 cursor-ew-resize items-center justify-center rounded-full border-2 border-white bg-accent-btn text-white shadow-lg')}>
             <span aria-hidden className="text-lg leading-none">↔</span>
           </div>
         </div>
       </div>
-      <p className="mt-3 text-sm text-muted">Иллюстрация-пример. <Placeholder>фото работ — от клиента</Placeholder></p>
+      <p className="mt-3 text-sm text-muted">Иллюстрация-пример. <Placeholder>фото работ</Placeholder></p>
     </div>
   );
 }

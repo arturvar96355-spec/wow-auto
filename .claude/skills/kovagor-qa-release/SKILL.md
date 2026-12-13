@@ -79,7 +79,7 @@ export default config;
 1. Создать репозиторий на GitHub и отправить код.
 2. В Cloudflare → Workers & Pages → Create → Pages → Connect to Git.
 3. Framework preset: Next.js (Static HTML Export). Build command: `npm run build`. Output: `out`.
-4. Адрес вида `wowauto-concept.pages.dev`. В названии проекта не использовать бренд клиента целиком, если он против; по умолчанию: `<клиент>-concept`.
+4. Адрес вида `<клиент>-concept.pages.dev`. В названии проекта не использовать бренд клиента целиком, если он против; по умолчанию: `<клиент>-concept`.
 
 **Запасной — GitHub Pages:** GitHub Actions с `actions/upload-pages-artifact` для папки `out`. Если сайт не в корне домена — задать `basePath` в `next.config.ts`.
 

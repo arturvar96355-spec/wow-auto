@@ -25,7 +25,7 @@ ok(await page.getByText(/Передние боковые, светопропус
 // Лампа
 await page.getByRole('tab', { name: 'Керамическая атермальная' }).click();
 await page.waitForTimeout(700);
-ok(await page.getByText(/из отзыва клиента/).isVisible(), 'лампа: цитата под керамикой');
+ok(await page.getByText(/пример отзыва/).isVisible(), 'лампа: цитата под керамикой');
 
 // Калькулятор
 await page.getByRole('button', { name: 'Весь кузов' }).click();

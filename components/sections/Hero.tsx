@@ -15,15 +15,15 @@ export function Hero() {
       <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-1/3 bg-gradient-to-t from-night to-transparent" />
       <Container className="relative">
         <div>
-          <a href={site.reviewsUrl} target="_blank" rel="noopener noreferrer">
+          <div>
             <Badge className="gap-2.5">
               <Star size={15} fill="#ff3b30" strokeWidth={0} />
-              <span className="tnum"><CountUp to={5} decimals={1} /> · <CountUp to={site.rating.marks} /> оценок на Яндекс Картах</span>
+              <span className="tnum"><CountUp to={site.rating.value} decimals={1} /> · <CountUp to={site.rating.marks} /> оценок (демо)</span>
             </Badge>
-          </a>
+          </div>
         </div>
         <h1 className="mt-6 max-w-[15ch] text-[clamp(2rem,5.2vw,4.5rem)] font-bold leading-[1.06] sm:max-w-[16ch]">
-          <SplitText text="Тонировка и защитные плёнки в Марьино" delay={0.1} />
+          <SplitText text="Тонировка и защитные плёнки в Москве" delay={0.1} />
         </h1>
         <p className="fade-up mt-6 max-w-xl text-lg text-text sm:text-xl" style={{ animationDelay: '0.5s' }}>{site.lead}.</p>
         <div className="fade-up mt-9 flex flex-wrap gap-3" style={{ animationDelay: '0.65s' }}><HeroCtas /></div>

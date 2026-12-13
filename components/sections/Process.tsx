@@ -9,10 +9,10 @@ function Glass({ filmRef }: { filmRef?: React.Ref<HTMLDivElement> }) {
   return (
     <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[28px] border border-line bg-gradient-to-br from-[#1c2430] via-[#101a26] to-[#0a1018] shadow-[var(--shadow-card)] [clip-path:polygon(0_6%,8%_0,92%_0,100%_100%,0_100%)]">
       <div aria-hidden className="absolute inset-0 bg-[linear-gradient(115deg,transparent_35%,rgb(255_255_255/0.08)_48%,transparent_60%)]" />
-      <div ref={filmRef} data-film className="absolute inset-0 border-l-2 border-wow bg-gradient-to-r from-[#050a12]/95 to-[#0b1a2a]/90">
+      <div ref={filmRef} data-film className="absolute inset-0 border-l-2 border-accent bg-gradient-to-r from-[#050a12]/95 to-[#0b1a2a]/90">
         <div aria-hidden className="absolute left-0 top-0 h-full w-0 -translate-x-1/2">
           <div className="absolute left-1/2 top-[8%] h-[84%] w-2 -translate-x-1/2 rounded-full bg-chrome shadow-[0_0_24px_rgb(255_59_48/0.6)]" />
-          <div className="absolute left-1/2 top-[44%] h-10 w-6 -translate-x-1/2 rounded-lg bg-wow" />
+          <div className="absolute left-1/2 top-[44%] h-10 w-6 -translate-x-1/2 rounded-lg bg-accent" />
         </div>
       </div>
     </div>
@@ -56,14 +56,14 @@ export function Process() {
       <div className="process-pin hidden min-h-screen items-center md:flex">
         <Container className="grid w-full items-center gap-12 py-20 lg:grid-cols-2">
           <div>
-            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-wow">Как проходит</p>
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">Как проходит</p>
             <h2 className="mb-10 text-[clamp(1.75rem,3.6vw,2.75rem)] font-bold">Пять шагов от консультации до осмотра</h2>
             <Glass />
           </div>
           <ol className="space-y-7">
             {steps.map((s) => (
               <li key={s.n} data-step className="flex gap-5">
-                <span className="font-display text-3xl font-bold text-wow tnum">{s.n}</span>
+                <span className="font-display text-3xl font-bold text-accent tnum">{s.n}</span>
                 <div>
                   <h3 className="font-display text-xl font-semibold">{s.title}</h3>
                   <p className="mt-1.5 max-w-md"><T>{s.text}</T></p>
@@ -76,17 +76,17 @@ export function Process() {
       {/* Мобильный и reduced motion: карточки без pin */}
       <div className="process-cards py-16 md:hidden">
         <Container>
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-wow">Как проходит</p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-accent">Как проходит</p>
           <h2 className="mb-8 text-[clamp(1.75rem,6vw,2.5rem)] font-bold">Пять шагов от консультации до осмотра</h2>
           <ol className="space-y-4">
             {steps.map((s) => (
               <li key={s.n}>
                 <Reveal>
                   <div className="rounded-[var(--radius-card)] border border-line bg-coat p-5">
-                    <span className="font-display text-2xl font-bold text-wow tnum">{s.n}</span>
+                    <span className="font-display text-2xl font-bold text-accent tnum">{s.n}</span>
                     <h3 className="mt-2 font-display text-lg font-semibold">{s.title}</h3>
                     <p className="mt-1.5 text-[15px]"><T>{s.text}</T></p>
-                    <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-line"><div className="h-full w-full origin-left animate-[film-fill_1.2s_var(--ease-out-expo)_both] bg-wow" /></div>
+                    <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-line"><div className="h-full w-full origin-left animate-[film-fill_1.2s_var(--ease-out-expo)_both] bg-accent" /></div>
                   </div>
                 </Reveal>
               </li>

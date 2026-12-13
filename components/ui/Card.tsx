@@ -18,7 +18,7 @@ export function Chip({ active, children, onClick, className }: { active?: boolea
   return (
     <button type="button" aria-pressed={active} onClick={onClick}
       className={cn('min-h-11 rounded-full border px-4 py-2 text-sm font-medium transition-colors duration-200',
-        active ? 'border-wow bg-wow/15 text-white' : 'border-line bg-white/[0.03] text-text hover:border-white/30 hover:text-chrome', className)}>
+        active ? 'border-accent bg-accent/15 text-white' : 'border-line bg-white/[0.03] text-text hover:border-white/30 hover:text-chrome', className)}>
       {children}
     </button>
   );

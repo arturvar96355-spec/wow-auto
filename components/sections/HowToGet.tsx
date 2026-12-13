@@ -9,13 +9,13 @@ import { T } from '@/components/ui/Text';
 
 export function HowToGet({ id = 'kak-zaekhat', full }: { id?: string; full?: boolean }) {
   return (
-    <Section id={id} eyebrow="Как заехать" title="Как найти въезд" lead={`${site.address}, ${site.district}.`}>
+    <Section id={id} eyebrow="Как заехать" title="Как найти въезд" lead={`${site.address}.`}>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {howToGet.map((s, i) => (
           <Reveal key={s.title} delay={i * 0.06}>
             <Card className="h-full">
               <PhotoPlaceholder caption={s.photo} />
-              <p className="mt-5 font-display text-sm text-wow">0{i + 1}</p>
+              <p className="mt-5 font-display text-sm text-accent">0{i + 1}</p>
               <h3 className="mt-1 font-display text-lg font-semibold"><T>{s.title}</T></h3>
               <p className="mt-2 text-[15px]"><T>{s.text}</T></p>
             </Card>

@@ -9,8 +9,8 @@ import { Container } from '@/components/ui/Section';
 
 export function Logo({ className }: { className?: string }) {
   return (
-    <Link href="/" aria-label="WoW auto — на главную" className={`font-display text-xl font-bold tracking-tight text-chrome ${className ?? ''}`}>
-      <span className="text-wow">WoW</span> auto
+    <Link href="/" aria-label="Nova auto — на главную" className={`font-display text-xl font-bold tracking-tight text-chrome ${className ?? ''}`}>
+      <span className="text-accent">Nova</span> auto
     </Link>
   );
 }
@@ -40,7 +40,7 @@ export function Header() {
         </div>
         <nav aria-label="Основное" className="hidden items-center gap-7 lg:flex">
           {nav.map((n) => (
-            <Link key={n.href} href={n.href} className="relative text-[15px] text-text transition-colors hover:text-chrome after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-wow after:transition-transform after:duration-300 hover:after:scale-x-100">{n.label}</Link>
+            <Link key={n.href} href={n.href} className="relative text-[15px] text-text transition-colors hover:text-chrome after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-300 hover:after:scale-x-100">{n.label}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-3">

@@ -8,7 +8,7 @@ export default function Privacy() {
   return (
     <Container className="pb-24 pt-36">
       <h1 className="text-4xl font-bold">Обработка персональных данных</h1>
-      <p className="mt-6 max-w-2xl text-lg"><Placeholder>политика — от клиента</Placeholder></p>
+      <p className="mt-6 max-w-2xl text-lg"><Placeholder>политика</Placeholder></p>
     </Container>
   );
 }

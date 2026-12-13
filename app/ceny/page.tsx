@@ -6,7 +6,7 @@ import { Placeholder } from '@/components/ui/Placeholder';
 import { BookingSection } from '@/components/sections/BookingSection';
 import { tg } from '@/lib/typograph';
 
-export const metadata: Metadata = { title: 'Цены', description: 'Цены «от» на все услуги WoW auto на одной странице.' };
+export const metadata: Metadata = { title: 'Цены', description: 'Цены «от» на все услуги Nova auto на одной странице.' };
 
 export default function Prices() {
   return (
@@ -14,7 +14,7 @@ export default function Prices() {
       <section className="pb-6 pt-32 sm:pt-40">
         <Container>
           <h1 className="text-[clamp(2rem,5.4vw,4rem)] font-bold">Цены «от»</h1>
-          <p className="mt-5 max-w-2xl text-lg">Все услуги на одной странице. Точную цену назовём по телефону. Цены в демо — <Placeholder>цены от клиента</Placeholder>.</p>
+          <p className="mt-5 max-w-2xl text-lg">Все услуги на одной странице. Точную цену назовём по телефону. Цены в демо — <Placeholder>цены не указаны</Placeholder>.</p>
         </Container>
       </section>
       <section className="py-12">

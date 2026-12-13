@@ -15,7 +15,7 @@ export function Directions() {
               <Link href={s.href} className="gloss group flex h-full flex-col rounded-[var(--radius-card)] border border-line bg-coat p-6 shadow-[var(--shadow-card)] transition-[transform,border-color] duration-300 ease-[var(--ease-out-expo)] hover:-translate-y-1 hover:border-white/25">
                 <div className="flex items-start justify-between">
                   <h3 className="font-display text-lg font-semibold">{s.title}</h3>
-                  <ArrowUpRight size={20} strokeWidth={1.5} className="text-muted transition-colors group-hover:text-wow" />
+                  <ArrowUpRight size={20} strokeWidth={1.5} className="text-muted transition-colors group-hover:text-accent" />
                 </div>
                 <p className="mt-3 flex-1 text-[15px]">{s.short}</p>
                 <div className="mt-6 flex items-center justify-between border-t border-line pt-4 text-sm">

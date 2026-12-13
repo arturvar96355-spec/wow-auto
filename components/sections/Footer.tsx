@@ -11,13 +11,12 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-4">
           <div>
             <Logo />
-            <p className="mt-3 text-sm">Тонировка и защитные плёнки в Марьино.</p>
+            <p className="mt-3 text-sm">{site.tagline}.</p>
           </div>
           <div className="text-sm">
             <p className="mb-2 font-semibold text-chrome">Адрес</p>
             <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-chrome">{site.address}</a>
-            <p>{site.district}</p>
-          </div>
+                      </div>
           <div className="text-sm">
             <p className="mb-2 font-semibold text-chrome">Связь</p>
             <a href={site.phoneHref} className="tnum hover:text-chrome">{site.phone}</a>

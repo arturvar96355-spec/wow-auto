@@ -16,7 +16,7 @@ export function Warranty() {
           return (
             <Reveal key={w.title} delay={i * 0.08}>
               <Card hover className="h-full">
-                <Icon size={28} strokeWidth={1.5} className="text-wow" />
+                <Icon size={28} strokeWidth={1.5} className="text-accent" />
                 <h3 className="mt-5 font-display text-lg font-semibold"><T>{w.title}</T></h3>
                 <p className="mt-2"><T>{w.text}</T></p>
               </Card>

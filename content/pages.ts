@@ -4,7 +4,7 @@ export type ServicePageData = {
 };
 
 export const pages: ServicePageData[] = [
-  { slug: 'tonirovka', title: 'Тонировка', h1: 'Тонировка в Марьино', tag: 'tint', service: 'Тонировка', widget: 'tint',
+  { slug: 'tonirovka', title: 'Тонировка', h1: 'Тонировка в Москве', tag: 'tint', service: 'Тонировка', widget: 'tint',
     lead: 'Примерьте затемнение на стекло и увидьте цену «от» до звонка.', widgetTitle: 'Примерка тонировки',
     includes: ['Задняя полусфера', 'По кругу', 'Передние боковые', 'Тонировка оптики', 'Полоса на лобовое', 'Съёмная тонировка', 'Снятие тонировки'],
     time: [{ label: 'Два передних стекла', value: '15–20 минут' }, { label: 'Задняя полусфера', value: 'около 40 минут' }, { label: 'По кругу', value: 'около часа' }] },
@@ -18,7 +18,7 @@ export const pages: ServicePageData[] = [
     time: [{ label: 'Время работ', value: null }] },
   { slug: 'polirovka-i-keramika', title: 'Полировка и керамика', h1: 'Полировка и керамика кузова и фар', tag: 'polish', service: 'Полировка и керамика', widget: 'ba-polish',
     lead: 'Вернём блеск лаку и фарам. Керамика защитит результат.', widgetTitle: 'До и после',
-    includes: ['Полировка кузова', 'Полировка фар', 'Керамическое покрытие кузова', 'Керамическое покрытие фар', 'Материалы: Ceramic Pro 9H, Aquapel'],
+    includes: ['Полировка кузова', 'Полировка фар', 'Керамическое покрытие кузова', 'Керамическое покрытие фар'],
     time: [{ label: 'Время работ', value: null }] },
   { slug: 'himchistka', title: 'Химчистка салона', h1: 'Химчистка салона', tag: 'clean', service: 'Химчистка салона', widget: 'ba-clean',
     lead: 'Цену «от» и состав работ укажем до визита.', widgetTitle: 'До и после',

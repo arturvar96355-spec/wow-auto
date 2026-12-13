@@ -13,9 +13,9 @@
   --color-chrome: #e9ecf1;
   --color-text: #b7bdc8;
   --color-muted: #8a91a0;
-  --color-wow: #ff3b30;
-  --color-wow-deep: #c8261d;
-  --color-wow-btn: #d92b21; /* белый текст на кнопке: контраст ≥ 4.5 */
+  --color-accent: #ff3b30;
+  --color-accent-deep: #c8261d;
+  --color-accent-btn: #d92b21; /* белый текст на кнопке: контраст ≥ 4.5 */
   --color-tint: #0b1a2a;
 
   --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
@@ -50,8 +50,8 @@ body {
 h1, h2, h3, h4 { font-family: var(--font-display); color: var(--color-chrome); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance; }
 .tnum { font-variant-numeric: tabular-nums; }
 
-:focus-visible { outline: 2px solid var(--color-wow); outline-offset: 3px; border-radius: 8px; }
-::selection { background: var(--color-wow); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 8px; }
+::selection { background: var(--color-accent); color: #fff; }
 
 /* Видимая заглушка под данные клиента */
 .placeholder {

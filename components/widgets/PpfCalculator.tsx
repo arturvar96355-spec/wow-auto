@@ -114,7 +114,7 @@ export function PpfCalculator() {
           <AnimatePresence>
             {ppfZones.filter((z) => sel.includes(z.id)).map((z) => (
               <motion.li key={z.id} layout initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.8 }} transition={{ duration: 0.25 }}>
-                <button type="button" onClick={() => toggle(z.id)} aria-label={`Убрать: ${z.label}`} className="min-h-9 rounded-full border border-wow/50 bg-wow/10 px-3 text-sm text-chrome">{z.label} ×</button>
+                <button type="button" onClick={() => toggle(z.id)} aria-label={`Убрать: ${z.label}`} className="min-h-9 rounded-full border border-accent/50 bg-accent/10 px-3 text-sm text-chrome">{z.label} ×</button>
               </motion.li>
             ))}
           </AnimatePresence>
@@ -127,7 +127,7 @@ export function PpfCalculator() {
               <motion.p key={total} initial={{ y: 12, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -12, opacity: 0 }} transition={{ duration: 0.25 }} className="mt-1 font-display text-3xl font-bold text-chrome tnum">от {formatRub(total)}</motion.p>
             ) : (
               <motion.p key="null" initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mt-1 text-chrome">
-                {sel.length ? <>Цена — после осмотра. <Placeholder>цены от клиента</Placeholder></> : 'Выберите зоны на схеме'}
+                {sel.length ? <>Цена — после осмотра. <Placeholder>цены не указаны</Placeholder></> : 'Выберите зоны на схеме'}
               </motion.p>
             )}
           </AnimatePresence>

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { HowToGet } from '@/components/sections/HowToGet';
 import { Container } from '@/components/ui/Section';
 
-export const metadata: Metadata = { title: 'Как заехать', description: 'Как найти въезд в WoW auto: Москва, Братиславская ул., 30.' };
+export const metadata: Metadata = { title: 'Как заехать', description: 'Как найти въезд: Москва, ул. Образцовая, 12.' };
 
 export default function Page() {
   return (

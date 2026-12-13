@@ -1,15 +1,15 @@
 export type Review = { id: string; text: string; name: string; tags: string[] };
-const src = 'Отзыв на Яндекс Картах';
-export const reviewSource = src;
+/** Все отзывы вымышленные: демонстрационный сайт. */
+export const reviewSource = 'Пример отзыва';
 export const reviews: Review[] = [
-  { id: 'dmitriy', name: 'Дмитрий', text: 'Было похоже на питстоп в F1: набежала толпа и машина выезжает.', tags: ['tint', 'speed'] },
-  { id: 'anton-price', name: 'Антон', text: 'Стоимость услуги была озвучена заблаговременно и осталась неизменной.', tags: ['price'] },
-  { id: 'kirill', name: 'Кирилл', text: 'Переложили два варианта, металлизированную и керамику, разницу видно сразу', tags: ['athermal', 'tint'] },
-  { id: 'marina', name: 'Марина', text: 'Пленка легла идеально, без пузырей и складок.', tags: ['ppf'] },
-  { id: 'anton-heat', name: 'Антон', text: 'В салоне меньше стало жарить и температура в салоне в жаркие дни упала на 5-7 градусов.', tags: ['athermal'] },
-  { id: 'aleksey', name: 'Алексей', text: 'Спасибо менеджеру за грамотную консультацию и отсутствие навязывания лишних услуг.', tags: ['price', 'tint'] },
-  { id: 'anastasiya', name: 'Анастасия', text: 'за 3 года активного пользования машиной ничего не произошло', tags: ['ppf', 'tint'] },
-  { id: 'anzhela', name: 'Анжела', text: 'Эдуард помог быстро подобрать пленку, сделали быстро и аккуратно', tags: ['tint', 'speed'] },
-  { id: 'artem', name: 'Артём', text: 'Привожу уже не первую машину на тонировку, всё как всегда на высшем уровне!', tags: ['tint'] },
+  { id: 'igor', name: 'Игорь', text: 'Две боковые сделали, пока я допивал кофе. Минут двадцать.', tags: ['tint', 'speed'] },
+  { id: 'maksim', name: 'Максим', text: 'Цену назвали по телефону, на месте она не изменилась.', tags: ['price'] },
+  { id: 'oleg', name: 'Олег', text: 'Положили рядом два образца, разницу видно сразу. Выбрал керамику.', tags: ['athermal', 'tint'] },
+  { id: 'natalya', name: 'Наталья', text: 'Плёнка на капоте легла ровно, без пузырей.', tags: ['ppf'] },
+  { id: 'sergey', name: 'Сергей', text: 'В жару в салоне заметно прохладнее, чем раньше.', tags: ['athermal'] },
+  { id: 'andrey', name: 'Андрей', text: 'Объяснили без нажима, лишнего не предлагали.', tags: ['price', 'tint'] },
+  { id: 'elena', name: 'Елена', text: 'Прошло два года, плёнка как новая.', tags: ['ppf', 'tint'] },
+  { id: 'ksenia', name: 'Ксения', text: 'Администратор быстро подобрал плёнку. Сделали аккуратно.', tags: ['tint', 'speed'] },
+  { id: 'pavel', name: 'Павел', text: 'Приезжаю уже с третьей машиной. Всё как всегда хорошо.', tags: ['tint'] },
 ];
 export const reviewsByTag = (tag: string, n = 3) => reviews.filter((r) => r.tags.includes(tag)).slice(0, n);

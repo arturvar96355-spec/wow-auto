@@ -13,7 +13,7 @@ import { setBooking, useBooking } from '@/lib/booking-store';
 import Link from 'next/link';
 
 const times = Array.from({ length: site.hours.close - site.hours.open }, (_, i) => `${site.hours.open + i}:00`);
-const fieldCls = 'min-h-12 w-full rounded-2xl border border-line bg-night px-4 text-chrome placeholder:text-muted focus:border-wow focus:outline-none';
+const fieldCls = 'min-h-12 w-full rounded-2xl border border-line bg-night px-4 text-chrome placeholder:text-muted focus:border-accent focus:outline-none';
 
 function nextDays() {
   const fmt = new Intl.DateTimeFormat('ru-RU', { weekday: 'short', day: 'numeric', month: 'short' });
@@ -55,9 +55,9 @@ export function BookingForm() {
       <AnimatePresence mode="wait" initial={false}>
         {done ? (
           <motion.div key="ok" initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }} className="py-4 text-center">
-            <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 260, damping: 18, delay: 0.1 }} className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-wow-btn text-white"><Check size={32} /></motion.span>
+            <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 260, damping: 18, delay: 0.1 }} className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent-btn text-white"><Check size={32} /></motion.span>
             <h3 className="mt-5 font-display text-2xl font-bold">Заявка готова</h3>
-            <p className="mx-auto mt-2 max-w-md">{site.messenger.number ? 'Открыли мессенджер с текстом заявки.' : <>Мессенджера для заявок пока нет: <Placeholder>номер WhatsApp — от клиента</Placeholder>. Позвоните или скопируйте текст.</>}</p>
+            <p className="mx-auto mt-2 max-w-md">{site.messenger.number ? 'Открыли мессенджер с текстом заявки.' : <>Мессенджера для заявок пока нет: <Placeholder>номер WhatsApp</Placeholder>. Позвоните или скопируйте текст.</>}</p>
             <pre className="mx-auto mt-5 max-w-md whitespace-pre-wrap rounded-2xl border border-line bg-night p-4 text-left text-sm text-text">{done}</pre>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Button href={site.phoneHref}><Phone size={18} strokeWidth={1.5} />Позвонить</Button>
@@ -74,7 +74,7 @@ export function BookingForm() {
                   <option value="">Выберите</option>
                   {bookingServices.map((s) => <option key={s}>{s}</option>)}
                 </select>
-                {err.service && <p className="mt-1 text-sm text-wow" role="alert">{err.service}</p>}
+                {err.service && <p className="mt-1 text-sm text-accent" role="alert">{err.service}</p>}
                 {b.note && <p className="mt-2 text-sm text-muted">Ваш выбор: {b.note}</p>}
               </div>
               <div>
@@ -98,12 +98,12 @@ export function BookingForm() {
               <div>
                 <label htmlFor="f-name" className="mb-2 block text-sm font-semibold text-chrome">Имя</label>
                 <input id="f-name" value={name} onChange={(e) => setName(e.target.value)} aria-invalid={!!err.name} autoComplete="name" className={fieldCls} />
-                {err.name && <p className="mt-1 text-sm text-wow" role="alert">{err.name}</p>}
+                {err.name && <p className="mt-1 text-sm text-accent" role="alert">{err.name}</p>}
               </div>
               <div>
                 <label htmlFor="f-phone" className="mb-2 block text-sm font-semibold text-chrome">Телефон</label>
                 <input id="f-phone" type="tel" inputMode="tel" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+7" aria-invalid={!!err.phone} autoComplete="tel" className={fieldCls} />
-                {err.phone && <p className="mt-1 text-sm text-wow" role="alert">{err.phone}</p>}
+                {err.phone && <p className="mt-1 text-sm text-accent" role="alert">{err.phone}</p>}
               </div>
             </div>
             <div className="flex flex-wrap items-center gap-4">
